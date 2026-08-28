@@ -1,8 +1,8 @@
-# 🤖 AI Resume Analyzer — React + Node.js + Gemini
+#AI Resume Analyzer — React + Node.js + Gemini
 
 A high-end, full-stack AI resume analyzer with animated React UI, real-time analysis, radar charts, bar charts, and a prioritized action plan.
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 resume-analyzer-react/
@@ -51,7 +51,7 @@ npm start
 # ✅ Opens at http://localhost:3000
 ```
 
-## ✨ Features
+## Features
 | Feature | Details |
 |---|---|
 | Drag & Drop Upload | PDF and TXT support, 5MB max |
@@ -67,7 +67,7 @@ npm start
 | Tabbed Dashboard | Overview / Sections / Jobs / Actions |
 | Dark Theme | Premium dark UI with glow effects |
 
-## 🛠 Tech Stack
+## Tech Stack
 | Layer | Technology |
 |---|---|
 | Frontend | React 18, Framer Motion, Recharts |
@@ -79,7 +79,7 @@ npm start
 | PDF Parsing | pdf-parse |
 | Fonts | Clash Display, Cabinet Grotesk |
 
-## 🌐 Deploy for Free
+
 **Backend → Render.com**
 1. Push backend folder to GitHub
 2. Create Web Service on render.com
@@ -92,5 +92,5 @@ npm start
 3. Set env var: REACT_APP_API_URL = your Render backend URL
 4. Deploy
 
-## 📝 Resume Description (copy-paste this)
+## 📝 Resume Description 
 > "Built a full-stack AI Resume Analyzer using React 18, Node.js, Express, and Google Gemini 1.5 Flash API. Features PDF parsing, ATS compatibility scoring, radar chart visualization, job-role match analysis, and a prioritized improvement action plan — with animated UI built using Framer Motion and Recharts."
